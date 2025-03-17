@@ -12,13 +12,17 @@
     align-items: center;
 }
 
-.header__list {
+.header__nav {
     display: flex;
+    justify-content: space-between;
     align-items: center;
     margin-left: auto;
+}
+
+.header__list {
+    display: flex;
     list-style-type: none;
     padding-left: 0;
-    margin-left: auto;
 }
 
 .header__item {
