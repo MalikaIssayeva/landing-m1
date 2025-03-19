@@ -139,9 +139,39 @@
     color: #414651;
     text-align: center;
 }
-.content {
-    color: #000;
+
+h1 {
+    width: 768px;
+    min-width: 768px;
+    height: 144px;
     font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 60px;
+    line-height: 72px;
+    letter-spacing: -0.02em;
+    color: #181D27;
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 1;
+}
+
+p {
+    width: 560px;
+    max-width: 560px;
+    height: 60px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #535862;
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 0;
+
 }
 
 .hero__image {
@@ -150,5 +180,6 @@
     border-top-right-radius: 64px;
     border-bottom-left-radius: 64px;
 }
+
 
 
