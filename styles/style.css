@@ -87,7 +87,7 @@
     border-bottom: 1px solid #535862;
     box-sizing: border-box;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     box-sizing: border-box;
     flex-direction: column;
@@ -101,7 +101,6 @@
     max-width: 1280px;
     height: 640px;
     gap: 160px;
-    padding: 70px;
 }
 
 #contact__us__button {
