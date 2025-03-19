@@ -1,6 +1,6 @@
 .header {
     position: sticky;
-    top: 0; 
+    top: 0;
     left: 0;
     z-index: 1000;
     width: 100%;
@@ -9,10 +9,10 @@
     height: 80px;
     border-bottom: 1px solid #fafafa;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    box-sizing: border-box;
     display: flex;
     justify-content: center;
     align-items: center;
+    box-sizing: border-box;
 }
 
 .container {
@@ -23,60 +23,60 @@
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
-
 }
 
 .logo__symbol {
     display: flex;
     align-items: center;
     margin-right: 8px;
-}
-
-.symbol__left,
-.symbol__right {
-    color: #7F56D9;
-}
-
-.symbol__slash {
-    color: #2196F3;
+    width: 31px;
+    height: 19px;
+    left: 32px;
+    top: 3px;
 }
 
 .header__logo {
     width: 82px;
     height: 24px;
-    letter-spacing: 0%;
+    letter-spacing: 0;
     display: flex;
     align-items: center;
     color: rgb(0, 0, 0);
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 24px;
 }
 
 .header__nav {
-    width: 319px;
-    height: 24px;
-    gap: 32px;
     display: flex;
     align-items: center;
+    width: 319px;
+    height: 24px;
+    justify-content: space-between;
 }
 
 .header__list {
     display: flex;
     list-style-type: none;
-    margin-left: 0;
-    gap: 32px;
+    gap: 13px; 
+    padding: 0;
+    margin: 0;
 }
 
 .header__icon {
     width: 24px;
     height: 24px;
     display: flex;
-    max-width: 100%;
 }
 
 .header__link {
     text-decoration: none;
-    color: black;
-    font-size: 16px;
     color: #535862;
+    font-weight: 600;
+    font-family: 'Inter';
+    font-size: 16px;
+    line-height: 24px;
 }
 
 .hero {
@@ -85,11 +85,9 @@
     height: 800px;
     margin: 0 auto;
     border-bottom: 1px solid #535862;
-    box-sizing: border-box;
     display: flex;
     justify-content: center;
     align-items: center;
-    box-sizing: border-box;
     flex-direction: column;
 }
 
@@ -107,9 +105,17 @@
     width: 146px;
     height: 60px;
     background: rgba(127, 86, 217, 1);
-    border: 2px solid;
+    border: 2px solid transparent;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 16px;
+    border-image-source: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 100%);
+    border-image-slice: 1; 
+    box-shadow: 
+        0px 1px 2px 0px var(--ColorsEffectsShadowsshadow-xs),
+        0px -2px 0px 0px var(--ColorsEffectsShadowsshadow-skeumorphic-inner) inset,
+        0px 0px 0px 1px var(--ColorsEffectsShadowsshadow-skeumorphic-inner-border) inset;
 }
-
 
 .hero__image {
     width: 560px;
@@ -117,3 +123,5 @@
     border-top-right-radius: 64px;
     border-bottom-left-radius: 64px;
 }
+
+
