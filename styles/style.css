@@ -79,3 +79,15 @@
     color: #535862;
 }
 
+.hero {
+    width: 100%;
+    max-width: 1440px;
+    height: 800px;
+    margin: 0 auto;
+    border-bottom: 1px solid #535862;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
