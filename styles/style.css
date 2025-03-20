@@ -13,6 +13,7 @@
     justify-content: center;
     align-items: center;
     box-sizing: border-box;
+    background-color: #FFFFFF;
 }
 
 .container {
@@ -103,11 +104,20 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
+}
+
+.content {
+    width: 624px;
+    height: 336px;
+    box-sizing: border-box;
 }
 
 .actions1 {
     width: 278px;
     height: 60px;
+    gap: 12px;
+    box-sizing: border-box;
 }
 
 #contact__us__button {
@@ -172,7 +182,8 @@ h1 {
 }
 
 .supporting__text {
-    width: 560px;
+    width: 100%;
+    max-width: 560px;
     height: 60px;
     font-family: 'Inter';
     font-style: normal;
@@ -192,6 +203,5 @@ p {
     border-bottom-left-radius: 64px;
     z-index: 1;
 }
-
 
 
