@@ -43,8 +43,6 @@ body {
     margin-right: 4px;
     width: 31px;
     height: 19px;
-    left: 32px;
-    top: 3px;
 }
 
 .header__logo {
@@ -285,7 +283,7 @@ body {
     border-radius: 0 64px;
     z-index: 1;
     object-fit: cover;
-    object-position: right left;
+    object-position: center;
 }
 
 .feature__section {
@@ -449,3 +447,15 @@ body {
     text-align: center;
     color: #535862;
 }
+
+.testimonial__image {
+    width: 480px;
+    height: 448px;
+    min-height: 448px;
+    border-radius: 0px;
+    border-bottom-right-radius: 24px;
+    box-sizing: border-box;
+    object-fit: cover;
+    object-position: center;
+}
+
