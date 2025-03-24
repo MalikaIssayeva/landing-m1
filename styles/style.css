@@ -298,10 +298,9 @@ body {
     padding: 0px 32px;
     gap: 32px;
     background: #FFFFFF;
-    position: relative;
-    z-index: 2;
-    flex-grow: 1;
-}
+    margin-bottom: 488px;
+} 
+/* доделать margin-bottom */
 
 .content2 {
     display: flex;
@@ -453,6 +452,10 @@ body {
     color: #535862;
 }
 
+#testimonial__section {
+    clear: both;
+}
+
 .testimonial__section {
     width: 100%;
     max-width: 1440px;
@@ -468,6 +471,7 @@ body {
     background: #FFFFFF;
     padding: 96px 0px;
     overflow: hidden;
+    margin: 0 auto;
 }
 
 .container4 {
@@ -480,8 +484,8 @@ body {
     max-width: 1280px;
     height: 448px;
     box-sizing: border-box;
-    margin: 0;
-}
+    margin: 0 auto;
+} 
 
 .content4 {
     display: flex;
@@ -492,7 +496,6 @@ body {
     width: 1216px;
     height: 448px;    
     border-radius: 24px;
-    margin: 0;
     background: #53389E;
 }
 
@@ -505,5 +508,4 @@ body {
     box-sizing: border-box;
     object-fit: cover;
     object-position: center;
-    margin: 0;
 }
