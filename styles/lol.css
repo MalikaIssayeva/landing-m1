@@ -1,0 +1,22 @@
+/* Supporting text */
+
+width: 768px;
+height: 60px;
+
+/* Text xl/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
