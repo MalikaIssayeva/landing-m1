@@ -183,7 +183,7 @@ body {
     white-space: nowrap;
 }
 
-.supporting__text {
+.supporting__text p {
     width: 100%;
     max-width: 560px;
     height: 60px;
@@ -427,7 +427,7 @@ body {
     height: 86px;
 }
 
-.txt {
+.txt__about h3 {
     font-family: 'Inter', sans-serif;
     font-style: normal;
     font-weight: 600;
@@ -439,7 +439,7 @@ body {
     height: 30px;
 }
 
-.subtxt {
+.txt__about p {
     width: 384px;
     height: 48px;
     font-family: 'Inter', sans-serif;
