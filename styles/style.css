@@ -5,6 +5,11 @@ html, body {
     image-rendering: pixelated;
 }
 
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+
 .header {
     position: sticky;
     top: 0;
