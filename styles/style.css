@@ -375,8 +375,7 @@ body {
     align-items: flex-start;
     padding: 0px 32px;
     gap: 64px;
-    width: 100%;
-    max-width: 1280px;
+    width: 1280px;
     height: 372px;
     box-sizing: border-box;
     margin: 0 auto;
@@ -427,7 +426,7 @@ body {
     height: 86px;
 }
 
-.txt__about h3 {
+.txt {
     font-family: 'Inter', sans-serif;
     font-style: normal;
     font-weight: 600;
