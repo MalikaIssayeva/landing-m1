@@ -1,399 +1,108 @@
-/* Testimonial section */
-
-/* Auto layout */
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-padding: 96px 0px;
-gap: 64px;
-
-width: 1440px;
-height: 640px;
-
-background: #FFFFFF;
-
-/* Inside auto layout */
-flex: none;
-order: 3;
-align-self: stretch;
-flex-grow: 0;
-
-
 /* Container */
 
 /* Auto layout */
 display: flex;
-flex-direction: row;
-justify-content: center;
-align-items: center;
+flex-direction: column;
+align-items: flex-start;
 padding: 0px 32px;
+gap: 64px;
 
 width: 1280px;
 max-width: 1280px;
-height: 448px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-align-self: stretch;
-flex-grow: 0;
-
-
-/* Content */
-
-/* Auto layout */
-display: flex;
-flex-direction: row;
-align-items: center;
-padding: 0px;
-
-width: 1216px;
-height: 448px;
-
-background: #53389E;
-border-radius: 24px;
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-flex-grow: 1;
-
-
-/* Content */
-
-/* Auto layout */
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: flex-start;
-padding: 64px;
-gap: 40px;
-
-width: 736px;
-height: 434px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-flex-grow: 1;
-
-
-/* Quote and attribution */
-
-/* Auto layout */
-display: flex;
-flex-direction: column;
-align-items: flex-start;
-padding: 0px;
-gap: 32px;
-
-width: 608px;
-height: 306px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-align-self: stretch;
-flex-grow: 0;
-
-
-/* Quote and stars */
-
-/* Auto layout */
-display: flex;
-flex-direction: column;
-align-items: flex-start;
-padding: 0px;
-gap: 24px;
-
-width: 608px;
-height: 176px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-align-self: stretch;
-flex-grow: 0;
-
-
-/* Stars */
-
-/* Auto layout */
-display: flex;
-flex-direction: row;
-align-items: center;
-padding: 0px;
-gap: 4px;
-
-width: 116px;
-height: 20px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-flex-grow: 0;
-
-
-/* Star icon */
-
-width: 20px;
-height: 20px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 0;
-flex-grow: 0;
-
-
-/* Star background */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #F5F5F5;
-border-radius: 0.5px;
-
-
-/* Star */
-
-position: absolute;
-width: 20px;
-height: 20px;
-left: 0px;
-top: 0px;
-
-
-
-/* Star */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #FEC84B;
-border-radius: 0.5px;
-
-
-/* Star icon */
-
-width: 20px;
-height: 20px;
+height: 372px;
 
 
 /* Inside auto layout */
 flex: none;
 order: 1;
+align-self: stretch;
 flex-grow: 0;
 
 
-/* Star background */
+/* Content */
 
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 64px 32px;
 
-background: #F5F5F5;
-border-radius: 0.5px;
-
-
-/* Star */
-
-position: absolute;
-width: 20px;
-height: 20px;
-left: 0px;
-top: 0px;
-
-
-
-/* Star */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #FEC84B;
-border-radius: 0.5px;
-
-
-/* Star icon */
-
-width: 20px;
-height: 20px;
+width: 1216px;
+height: 372px;
 
 
 /* Inside auto layout */
 flex: none;
-order: 2;
+order: 0;
+align-self: stretch;
 flex-grow: 0;
 
 
-/* Star background */
+/* _Feature text */
 
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
 
-background: #F5F5F5;
-border-radius: 0.5px;
-
-
-/* Star */
-
-position: absolute;
-width: 20px;
-height: 20px;
-left: 0px;
-top: 0px;
-
-
-
-/* Star */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #FEC84B;
-border-radius: 0.5px;
-
-
-/* Star icon */
-
-width: 20px;
-height: 20px;
+width: 384px;
+min-width: 320px;
+height: 154px;
 
 
 /* Inside auto layout */
 flex: none;
-order: 3;
-flex-grow: 0;
+order: 0;
+flex-grow: 1;
 
 
-/* Star background */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #F5F5F5;
-border-radius: 0.5px;
-
-
-/* Star */
-
-position: absolute;
-width: 20px;
-height: 20px;
-left: 0px;
-top: 0px;
-
-
-
-/* Star */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #FEC84B;
-border-radius: 0.5px;
-
-
-/* Star icon */
-
-width: 20px;
-height: 20px;
-
-
-/* Inside auto layout */
-flex: none;
-order: 4;
-flex-grow: 0;
-
-
-/* Star background */
+/* Featured icon */
 
 box-sizing: border-box;
 
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
+width: 48px;
+height: 48px;
 
-border: 1px solid #FEC84B;
-border-radius: 0.5px;
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
 
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
 
-/* Star */
-
-position: absolute;
-width: 20px;
-height: 20px;
-left: 0px;
-top: 0px;
-
-
-
-/* Star */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 2.5%;
-bottom: -2.5%;
-
-background: #FEC84B;
-border-radius: 0.5px;
-
-
-/* Quote */
-
-width: 608px;
-height: 132px;
-
-/* Display md/Medium */
-font-family: 'Inter';
-font-style: normal;
-font-weight: 500;
-font-size: 36px;
-line-height: 44px;
-/* or 122% */
-letter-spacing: -0.02em;
-
-color: #FFFFFF;
-
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
 
 /* Inside auto layout */
 flex: none;
-order: 1;
-align-self: stretch;
+order: 0;
 flex-grow: 0;
+
+
+/* face-content */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #FFFFFF;
 
 
 /* Text and supporting text */
@@ -401,12 +110,12 @@ flex-grow: 0;
 /* Auto layout */
 display: flex;
 flex-direction: column;
-align-items: flex-start;
+align-items: center;
 padding: 0px;
-gap: 4px;
+gap: 8px;
 
-width: 608px;
-height: 56px;
+width: 384px;
+height: 86px;
 
 
 /* Inside auto layout */
@@ -418,18 +127,19 @@ flex-grow: 0;
 
 /* Text */
 
-width: 608px;
-height: 28px;
+width: 384px;
+height: 30px;
 
-/* Text lg/Semibold */
+/* Text xl/Semibold */
 font-family: 'Inter';
 font-style: normal;
 font-weight: 600;
-font-size: 18px;
-line-height: 28px;
-/* identical to box height, or 156% */
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
 
-color: #FFFFFF;
+color: #181D27;
 
 
 /* Inside auto layout */
@@ -441,8 +151,8 @@ flex-grow: 0;
 
 /* Supporting text */
 
-width: 608px;
-height: 24px;
+width: 384px;
+height: 48px;
 
 /* Text md/Regular */
 font-family: 'Inter';
@@ -450,9 +160,10 @@ font-style: normal;
 font-weight: 400;
 font-size: 16px;
 line-height: 24px;
-/* identical to box height, or 150% */
+/* or 150% */
+text-align: center;
 
-color: #E9D7FE;
+color: #535862;
 
 
 /* Inside auto layout */
@@ -462,7 +173,7 @@ align-self: stretch;
 flex-grow: 0;
 
 
-/* Pagination dot group */
+/* Buttons/Button */
 
 /* Auto layout */
 display: flex;
@@ -470,10 +181,11 @@ flex-direction: row;
 justify-content: center;
 align-items: center;
 padding: 0px;
-gap: 16px;
+gap: 6px;
 
-width: 62px;
-height: 10px;
+display: none;
+width: 114px;
+height: 24px;
 
 
 /* Inside auto layout */
@@ -482,13 +194,12 @@ order: 2;
 flex-grow: 0;
 
 
-/* _Pagination dot indicator */
+/* placeholder */
 
-width: 10px;
-height: 10px;
+display: none;
+width: 20px;
+height: 20px;
 
-background: #FFFFFF;
-border-radius: 9999px;
 
 /* Inside auto layout */
 flex: none;
@@ -496,13 +207,32 @@ order: 0;
 flex-grow: 0;
 
 
-/* _Pagination dot indicator */
+/* Icon */
 
-width: 10px;
-height: 10px;
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
 
-background: #9E77ED;
-border-radius: 9999px;
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
 
 /* Inside auto layout */
 flex: none;
@@ -510,13 +240,11 @@ order: 1;
 flex-grow: 0;
 
 
-/* _Pagination dot indicator */
+/* arrow-right */
 
-width: 10px;
-height: 10px;
+width: 20px;
+height: 20px;
 
-background: #9E77ED;
-border-radius: 9999px;
 
 /* Inside auto layout */
 flex: none;
@@ -524,73 +252,93 @@ order: 2;
 flex-grow: 0;
 
 
-/* _Pagination dot indicator */
+/* Icon */
 
-display: none;
-width: 10px;
-height: 10px;
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
 
-background: #E9EAEB;
-border-radius: 9999px;
+border: 1.66667px solid #6941C6;
+
+
+/* _Feature text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 384px;
+min-width: 320px;
+height: 154px;
+
 
 /* Inside auto layout */
 flex: none;
-order: 3;
-flex-grow: 0;
+order: 1;
+flex-grow: 1;
 
 
-/* _Pagination dot indicator */
+/* Featured icon */
 
-display: none;
-width: 10px;
-height: 10px;
+box-sizing: border-box;
 
-background: #E9EAEB;
-border-radius: 9999px;
+width: 48px;
+height: 48px;
 
-/* Inside auto layout */
-flex: none;
-order: 4;
-flex-grow: 0;
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
 
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
 
-/* _Pagination dot indicator */
-
-display: none;
-width: 10px;
-height: 10px;
-
-background: #E9EAEB;
-border-radius: 9999px;
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
 
 /* Inside auto layout */
 flex: none;
-order: 5;
+order: 0;
 flex-grow: 0;
 
 
-/* _Pagination dot indicator */
+/* heart-rounded */
 
-display: none;
-width: 10px;
-height: 10px;
-
-background: #E9EAEB;
-border-radius: 9999px;
-
-/* Inside auto layout */
-flex: none;
-order: 6;
-flex-grow: 0;
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
 
 
-/* Image */
 
-width: 480px;
-height: 448px;
-min-height: 448px;
+/* Icon */
 
-border-radius: 0px;
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Text and supporting text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 384px;
+height: 86px;
+
 
 /* Inside auto layout */
 flex: none;
@@ -599,12 +347,1027 @@ align-self: stretch;
 flex-grow: 0;
 
 
-/* image0_0 1 */
+/* Text */
+
+width: 384px;
+height: 30px;
+
+/* Text xl/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #181D27;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Supporting text */
+
+width: 384px;
+height: 48px;
+
+/* Text md/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Buttons/Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 114px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* placeholder */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
 
 position: absolute;
-width: 480px;
-height: 448px;
-left: 0px;
-top: 0px;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
 
-background: url(image0_0.jpg);
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* arrow-right */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* _Feature text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 384px;
+min-width: 320px;
+height: 154px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Featured icon */
+
+box-sizing: border-box;
+
+width: 48px;
+height: 48px;
+
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
+
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
+
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* stars-02 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Text and supporting text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 384px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 384px;
+height: 30px;
+
+/* Text xl/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #181D27;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Supporting text */
+
+width: 384px;
+height: 48px;
+
+/* Text md/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Buttons/Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 114px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* placeholder */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* arrow-right */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* _Feature text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 384px;
+min-width: 320px;
+height: 154px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 1;
+
+
+/* Featured icon */
+
+box-sizing: border-box;
+
+width: 48px;
+height: 48px;
+
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
+
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
+
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* message-smile-circle */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 9.97%;
+right: 12.5%;
+top: 12.5%;
+bottom: 16.67%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Text and supporting text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 384px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 384px;
+height: 30px;
+
+/* Text xl/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #181D27;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Supporting text */
+
+width: 384px;
+height: 48px;
+
+/* Text md/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Buttons/Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 114px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* placeholder */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* arrow-right */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* _Feature text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 384px;
+min-width: 320px;
+height: 154px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 1;
+
+
+/* Featured icon */
+
+box-sizing: border-box;
+
+width: 48px;
+height: 48px;
+
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
+
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
+
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* flag-05 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 11.62%;
+right: 12.04%;
+top: 10.42%;
+bottom: 10.42%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Text and supporting text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 384px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 384px;
+height: 30px;
+
+/* Text xl/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #181D27;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Supporting text */
+
+width: 384px;
+height: 48px;
+
+/* Text md/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Buttons/Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 114px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* placeholder */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* arrow-right */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* _Feature text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 20px;
+
+width: 384px;
+min-width: 320px;
+height: 154px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 1;
+
+
+/* Featured icon */
+
+box-sizing: border-box;
+
+width: 48px;
+height: 48px;
+
+background: #7F56D9;
+/* Shadows/shadow-xs-skeuomorphic
+
+Used to create a subtle skeuomorphic effect in components such as buttons and tabs.
+
+This can be removed or replaced with shadow-xs if you prefer a flat style.
+*/
+box-shadow: 0px 1px 2px rgba(10, 13, 18, 0.05), inset 0px 0px 0px 1px rgba(10, 13, 18, 0.18), inset 0px -2px 0px rgba(10, 13, 18, 0.05);
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* target-03 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 12px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #FFFFFF;
+
+
+/* Text and supporting text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 384px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 384px;
+height: 30px;
+
+/* Text xl/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #181D27;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Supporting text */
+
+width: 384px;
+height: 48px;
+
+/* Text md/Regular */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: center;
+
+color: #535862;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Buttons/Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 114px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* placeholder */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.66667px solid #6941C6;
+
+
+/* Text */
+
+width: 88px;
+height: 24px;
+
+/* Text md/Semibold */
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+/* identical to box height, or 150% */
+
+color: #6941C6;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* arrow-right */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.66667px solid #6941C6;
