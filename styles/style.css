@@ -593,3 +593,35 @@ body {
     line-height: 24px;
     color: #E9D7FE;
 }
+
+.pagination__dot {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 16px;
+    width: 62px;
+    height: 10px;
+}
+
+.dot__one {
+    width: 10px;
+    height: 10px;
+    background: #FFFFFF;
+    border-radius: 9999px;
+}
+
+.dot__two {
+    width: 10px;
+    height: 10px;
+    background: #9E77ED;
+    border-radius: 9999px;
+}
+
+.dot__three {
+    width: 10px;
+    height: 10px;
+    background: #9E77ED;
+    border-radius: 9999px;
+}
