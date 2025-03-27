@@ -86,7 +86,7 @@ body {
     margin: 0;
 }
 
-.theme-toggle {
+.theme__toggle {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -128,7 +128,7 @@ body {
     background: #FFFFFF;
 }
 
-.container2 {
+.hero__container {
     width: 100%;
     max-width: 1280px;
     height: 640px;
@@ -142,7 +142,7 @@ body {
     box-sizing: border-box;
 }
 
-.content {
+.hero__content {
     width: 624px;
     height: 336px;
     box-sizing: border-box;
@@ -197,7 +197,7 @@ body {
     color: #535862;
 }
 
-.actions1 {
+.action__buttons {
     width: 278px;
     height: 60px;
     gap: 12px;
@@ -286,7 +286,7 @@ body {
     object-position: center;
 }
 
-.feature__section {
+.features__section {
     width: 100%;
     max-width: 1280px;
     height: 160px;
@@ -302,7 +302,7 @@ body {
 } 
 /* доделать margin-bottom */
 
-.content2 {
+.feature__header__container {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -314,7 +314,7 @@ body {
     height: 160px;
 }
 
-.heading__2 {
+.features__heading {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -339,7 +339,7 @@ body {
     text-align: center;
 }
 
-.heading__two {
+.heading {
     font-family: 'Inter', sans-serif;
     font-style: normal;
     display: flex;
@@ -354,7 +354,7 @@ body {
     color: #181D27;
 }
 
-.supporting__text2 {
+.features__supporting__text {
     font-family: 'Inter', sans-serif;
     font-style: normal;
     color: #535862;
@@ -369,7 +369,7 @@ body {
     align-items: center;
 }
 
-.container3 {
+.features__container {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -383,7 +383,7 @@ body {
     margin: 0 auto;
 }
 
-.content3 {
+.features__content {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -398,7 +398,7 @@ body {
     margin: 0 auto;
 }
 
-.feature__text2 {
+.features__text {
     display: flex;
     flex-direction: column;
     align-items: center;
