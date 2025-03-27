@@ -21,7 +21,6 @@ body {
     justify-content: center;
     align-items: center;
     box-sizing: border-box;
-    background-color: #FFFFFF;
     flex-direction: column;
     padding: 0px;
 }
@@ -125,7 +124,6 @@ body {
     gap: 64px;
     box-sizing: border-box;
     isolation: isolate;
-    background: #FFFFFF;
 }
 
 .hero__container {
@@ -288,21 +286,19 @@ body {
 
 .features__section {
     width: 100%;
-    max-width: 1280px;
-    height: 160px;
+    max-width: 1440px;
+    height: 788px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     box-sizing: border-box;
-    padding: 0px 32px;
-    gap: 32px;
-    background: #FFFFFF;
-    margin-bottom: 488px;
+    padding: 96px 0px;
+    gap: 64px;
+    background: #FAFAFA;
 } 
-/* доделать margin-bottom */
 
-.feature__header__container {
+.features__header__container {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -376,8 +372,8 @@ body {
     justify-content: flex-start;
     padding: 0px 32px;
     gap: 64px;
+    width: 1280px;
     max-width: 1280px;
-    width: 100%;
     height: 372px;
     box-sizing: border-box;
     margin: 0 auto;
@@ -408,9 +404,10 @@ body {
     min-width: 320px;
     height: 154px;
     box-sizing: border-box;
+    margin: 0 auto;
 }
 
-.lol {
+.icon {
     box-sizing: border-box;
     width: 48px;
     height: 48px;
@@ -421,13 +418,15 @@ body {
     border-radius: 10px;
 }
 
-.txt__about {
+.text__content {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 0px;
     width: 384px;
     height: 86px;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .txt {
@@ -442,7 +441,7 @@ body {
     height: 30px;
 }
 
-.txt__about p {
+.text__content p {
     width: 384px;
     height: 48px;
     font-family: 'Inter', sans-serif;
