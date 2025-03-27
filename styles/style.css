@@ -530,6 +530,16 @@ body {
     height: 20px;
 }
 
+.quote__stars {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 24px;
+    width: 608px;
+    height: 176px;
+}
+
 .stars {
     display: flex;
     flex-direction: row;
@@ -538,4 +548,17 @@ body {
     gap: 4px;
     width: 116px;
     height: 20px;
+}
+
+.quote {
+    width: 608px;
+    height: 132px;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.02em;
+    
+    color: #FFFFFF;
 }
