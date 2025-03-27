@@ -504,7 +504,17 @@ body {
     height: 434px;
 }
 
-.testimonial__image {
+.quote__attribution {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 32px;
+    width: 608px;
+    height: 306px;  
+}
+
+.testimonial__image__girl {
     width: 480px;
     height: 448px;
     min-height: 448px;
@@ -513,4 +523,19 @@ body {
     box-sizing: border-box;
     object-fit: cover;
     object-position: center;
+}
+
+.testimonial__image__star {
+    width: 20px;
+    height: 20px;
+}
+
+.stars {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 4px;
+    width: 116px;
+    height: 20px;
 }
