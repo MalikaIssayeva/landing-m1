@@ -46,6 +46,7 @@ html, body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    cursor: pointer;
 }
 
 .logo__text {
@@ -58,6 +59,8 @@ html, body {
     font-weight: 600;
     font-size: 24px;
     line-height: 24px;
+    text-decoration: none;
+    color: inherit; 
 }
 
 .header__nav {
@@ -1490,8 +1493,6 @@ html, body {
     gap: 6px; 
     width: 133px;
     height: 24px;
-    background: transparent;
-    border: none;
 }
 
 #contact__btn2 {
@@ -1503,8 +1504,6 @@ html, body {
     gap: 6px;
     width: 165px;
     height: 24px;
-    background: transparent;
-    border: none;
 }
 
 #contact__btn3 {
@@ -1516,8 +1515,6 @@ html, body {
     gap: 6px;
     width: 194px;
     height: 48px;
-    background: transparent;
-    border: none;
 }
 
 #contact__btn4 {
@@ -1529,8 +1526,6 @@ html, body {
     gap: 6px;
     width: 144px;
     height: 24px;
-    background: transparent;
-    border: none;
 }
 
 .contact__btn__txt1 {
@@ -1542,6 +1537,8 @@ html, body {
     font-size: 16px;
     line-height: 24px;
     color: #6941C6;
+    text-decoration: none;
+    color: inherit; 
 }
 
 .contact__btn__txt2 {
@@ -1553,6 +1550,7 @@ html, body {
     font-size: 16px;
     line-height: 24px;
     color: #6941C6;
+    text-decoration: none;
 }
 
 .contact__btn__txt3 {
@@ -1565,6 +1563,7 @@ html, body {
     line-height: 24px;
     color: #6941C6;
     text-align: start;
+    text-decoration: none;
 }
 
 .contact__btn__txt4 {
@@ -1576,6 +1575,7 @@ html, body {
     font-size: 16px;
     line-height: 24px;
     color: #6941C6;
+    text-decoration: none;
 }
 
 .footer {
