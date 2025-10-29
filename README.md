@@ -10,13 +10,6 @@ This project involves creating a structured, semantic web page using **HTML and 
 - Understand **positioning, pseudo-elements, and pseudo-classes**
 - Develop debugging skills using **Chrome DevTools**
 
-## 📜 Project Requirements
-- Use only **vanilla HTML and CSS** (No external libraries or preprocessors such as Bootstrap, Tailwind, SCSS, etc.).
-- The project must run **without console errors** in modern browsers.
-- Ensure **cross-browser compatibility**.
-- Pass the **W3C HTML & CSS validator**.
-- Implement a **pixel-perfect design** based on Figma specifications (1440px width for Main and Projects pages).
-
 ## 📌 Features & Implementation
 ### 🏗️ **Structure & Semantics**
 - Use **semantic HTML5 elements** like `<header>`, `<nav>`, `<main>`, `<footer>`, `<h1>` - `<h6>`, `<ul>`, etc.
